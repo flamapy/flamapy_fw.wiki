@@ -17,4 +17,26 @@ The next step are similar, but use the official Pypi:
 8. We can install our package: pip install famapy
 
 
+# Steps to create new version
+
+
+1. Modify CHANGELOG.md with the new changes
+
+2. Create new git tag
+
+```
+git tag -a vX.Y.Z -m "COMMENT ABOUT THIS VERSION"
+git push --tags
+```
+
+3. Update Pypi package
+
+```
+# With the clean repository and previous steps finished
+python3 setup.py sdist bdist_wheel
+python3 -m twine upload --repository pypi dist/*
+```
+
+
+
 
