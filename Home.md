@@ -19,15 +19,14 @@ The next step are similar, but use the official Pypi:
 
 # Steps to create new version
 
-
-1. Modify CHANGELOG.md with the new changes
-
-2. Create new git tag
+1. Create new git tag
 
 ```
-git tag -a vX.Y.Z -m "COMMENT ABOUT THIS VERSION"
+git tag -a vX.Y.Z -m "build: release X.Y.Z"
 git push --tags
 ```
+
+2. Add changelog in [releases](https://github.com/diverso-lab/core/releases)
 
 3. Update Pypi package
 
@@ -36,7 +35,3 @@ git push --tags
 python3 setup.py sdist bdist_wheel
 python3 -m twine upload --repository pypi dist/*
 ```
-
-
-
-
