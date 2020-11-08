@@ -19,23 +19,23 @@ The next step are similar, but use the official Pypi:
 
 # Steps to create new version
 
-0. Change version in setup.py
+1. Change version in setup.py
 
-1. Create new git tag
+2. Create new git tag
 
 ```
 git tag -a vX.Y.Z -m "build: release X.Y.Z"
 git push --tags
 ```
 
-2. Add changelog in [releases](https://github.com/diverso-lab/core/releases)
+3. Add changelog in [releases](https://github.com/diverso-lab/core/releases)
 
 ```
 # Each change should be attach with (#ISSUE_NUMBER) and SHA_COMMIT
 * Discover catch exception and show message instead throw exception (#2) 416fef590a734e0b2dca255b788f47c7fc028672
 ```
 
-3. Update Pypi package
+4. Update Pypi package
 
 ```
 # With the clean repository and previous steps finished
