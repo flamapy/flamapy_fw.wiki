@@ -28,6 +28,11 @@ git push --tags
 
 2. Add changelog in [releases](https://github.com/diverso-lab/core/releases)
 
+```
+# Each change should be attach with (#ISSUE_NUMBER) and SHA_COMMIT
+* Discover catch exception and show message instead throw exception (#2) 416fef590a734e0b2dca255b788f47c7fc028672
+```
+
 3. Update Pypi package
 
 ```
