@@ -19,6 +19,8 @@ The next step are similar, but use the official Pypi:
 
 # Steps to create new version
 
+0. Change version in setup.py
+
 1. Create new git tag
 
 ```
