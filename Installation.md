@@ -1,5 +1,3 @@
-# Installation
-
 The prefered way of installation is to relying on the python pip package manager(Pypi: https://pypi.org/project/famapy/). To install the core you can perform a
 
 ```
@@ -13,7 +11,7 @@ pip install famapy-fm famapy-sat
 This will install both, the plugin that enables support for feature models and the plugin that install SAT support. 
 
 
-## Advanced
+### Advanced
 You might also want to install without relying on any package manager, to do that, simply clone each repository of the organization and execute its install. For example, to install the core you might need to execute:
 ```
 git clone https://github.com/diverso-lab/core
