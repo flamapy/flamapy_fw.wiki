@@ -1,3 +1,5 @@
+### Basic
+
 The prefered way of installation is to relying on the python pip package manager(Pypi: https://pypi.org/project/famapy/). To install the core you can perform a
 
 ```
