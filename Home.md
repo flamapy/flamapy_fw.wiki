@@ -1,44 +1,16 @@
-Welcome to the core wiki!
-
-# Generate pip package
-
-Follow steps to Test Pypi: https://packaging.python.org/tutorials/packaging-projects/
-
-The next step are similar, but use the official Pypi:
-
-1. Create setup.py
-2. Update wheel and setuptools: `python3 -m pip install --upgrade setuptools wheel`
-3. Generate dist folder with distributing files: `python3 setup.py sdist bdist_wheel`
-4. Register user in pypi: https://pypi.org/account/register/
-5. Create API Token in pypi web (inside accounts settings)
-6. With generated token, create the ~/.pypirc how to say the previous step
-6. Install twine (tools to upload the distribution package): `python3 -m pip install --upgrade twine`
-7. Run twine and upload files: `python3 -m twine upload --repository pypi dist/*`
-8. We can install our package: pip install famapy
+Welcome to the famapy wiki!
 
 
-# Steps to create new version
+FaMaPy is a Python-based AAFM framework that takes into consideration previous AAFM tool designs and enables multi-solver and multi-metamodel support for the integration of AAFM tooling on the Python ecosystem.
 
-1. Change version in setup.py
+The main features of the framework are:
+* Easy to extend by enabling the creation of new plugins following a semi-automatic generator approach.
+* Support multiple variability models. Currently, it provides support for cardinality-based feature models. However, it is easy to integrate others such as attributed feature models
+* Support multiple solvers. Currently, it provides support for the PySAT metasolver, which enables more than ten different solvers.
+* Support multiple operations. It is developed, having in mind multi-model operations such as those depicted by Familiar  and single-model operations.
 
-2. Create new git tag
+In this wiki you'll find the documentation of this proyect. 
 
-```
-git tag -a vX.Y.Z -m "build: release X.Y.Z"
-git push --tags
-```
-
-3. Add changelog in [releases](https://github.com/diverso-lab/core/releases)
-
-```
-# Each change should be attach with (#ISSUE_NUMBER) and SHA_COMMIT
-* Discover catch exception and show message instead throw exception (#2) 416fef590a734e0b2dca255b788f47c7fc028672
-```
-
-4. Update Pypi package
-
-```
-# With the clean repository and previous steps finished
-python3 setup.py sdist bdist_wheel
-python3 -m twine upload --repository pypi dist/*
-```
+[Installation]
+[Usage]
+[Development]
