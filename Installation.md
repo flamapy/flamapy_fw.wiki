@@ -5,7 +5,7 @@ The prefered way of installation is to relying on the python pip package manager
 ```
 pip install famapy
 ```
-but remember that to execute analysis operation you might need some other repositories. For example, to perform AAFM[AAFM](https://isa-group.github.io/aafm-quo-vadis/) over feature models you might also install
+but remember that to execute analysis operation you might need some other repositories. For example, to perform [AAFM](https://isa-group.github.io/aafm-quo-vadis/) over feature models you might also install
 
 ```
 pip install famapy-fm famapy-sat
