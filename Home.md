@@ -11,6 +11,6 @@ The main features of the framework are:
 
 In this wiki you'll find the documentation of this proyect. 
 
-[Installation]
-[Usage]
-[Development]
+[[Installation]]
+[[Usage]]
+[[Development]]
