@@ -14,3 +14,15 @@ In this wiki you'll find the documentation of this proyect.
 * [[Installation]]
 * [[Usage]]
 * [[Development]]
+
+
+## Available plugins and related proyects
+[famapy-fm](https://github.com/diverso-lab/fm_metamodel)
+[famapy-sat](https://github.com/diverso-lab/pysat_metamodel)
+
+## Changelog
+Detailed changes for each release are documented in the [release notes](https://github.com/diverso-lab/core/releases)
+
+## Contributing
+
+See [CONTRIBUTING.md](https://github.com/diverso-lab/core/blob/master/CONTRIBUTING.md)
