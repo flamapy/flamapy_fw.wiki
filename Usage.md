@@ -3,21 +3,6 @@ To use famapy, any user can assume different roles.
 
 
 ## Usage
-
-### Create new plugins with the provide generator tool
-
-FaMaPy framework provides a tools to generate structure for new plugins.
-
-The tools is `famapy_admin.py`
-
-You can create a new plugins with the next command:
-
-```
-famapy_admin.py --path PLUGIN_PATH NAME_PLUGIN EXTENSION_PLUGIN
-# Example
-famapy_admin.py --path /home/user/famapy-plugin1 plugin1 plug1
-```
-
 ### Install existing plugins
 
 The known plugins that you can install with pip are:
