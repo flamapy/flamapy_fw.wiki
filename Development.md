@@ -74,8 +74,8 @@ ln -s pysat_metamodel/famapy/metamodels/pysat_metamodel core/famapy/metamodels/p
 
 Your environment is prepared.
 
-
-### Run tests
+### Testing
+#### Run tests
 
 With the module installed, you can execute:
 
@@ -84,22 +84,7 @@ pip install pytest
 make pytest
 ```
 
-## Execute tests
-
-Execute test with install package:
-
-```
-pip install pytest
-python -m pytest
-```
-
-Execute test with module installed:
-
-```
-pip install -e .
-pytest
-```
-### Run test with coverage
+#### Run test with coverage
 
 ```
 pip install pytest coverage
@@ -107,7 +92,7 @@ make cov
 ```
 
 
-### Review code quality and styles error
+#### Review code quality and styles error
 
 ```
 pip install prospector
@@ -115,12 +100,9 @@ make lint
 ```
 
 
-### Review hint typing
+#### Review hint typing
 
 ```
 pip install mypy
 make mypy
 ```
-
-
-
