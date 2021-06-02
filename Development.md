@@ -1,5 +1,3 @@
-## Development
-
 ### Create new plugins with the provide generator tool
 
 FaMaPy framework provides a tools to generate structure for new plugins.
@@ -106,3 +104,6 @@ make lint
 pip install mypy
 make mypy
 ```
+
+### Deployment
+You can check how to deploy this tool using different delivery options in [[Deployment]].
