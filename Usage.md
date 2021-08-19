@@ -36,7 +36,8 @@ hug -f famapy/endpoint/diverso-lab.py -c use_operation_from_file Valid <path to 
 To execute a simple operation in our script we should import the module and simply call the operation. For example
 
 ```
-from famapy.core.discover import DiscoverMetamodels # This loads the tool in the python execution eviroment
+from famapy.core.discover import DiscoverMetamodels # This loads the tool in the python execution environment
+dm = DiscoverMetamodels() # Instantiate the class
 result = dm.use_operation_from_file(operation, filename) # This launch the operation and stores the result on the result variable
 ```
 Then you can printout the result or perform any other operation on it. 
