@@ -13,4 +13,4 @@ git commit -m 'message' --allow-empty
 git push -u origin new-branch
 ```
 4. Create a PR with this empty commit, from your new branch, to base repository's develop branch.
-5. From this, any change you commit and push to your branch will be added to the PR. Keep commiting until you finish developing your contribution and close your pull request so maintainers can revise it.
+5. From this, any change you commit and push to your branch will be added to the PR. Keep committing until you finish developing your contribution and close your pull request so maintainers can revise it.
