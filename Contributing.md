@@ -8,7 +8,7 @@
 ```
 git branch new-branch develop
 ```
-4. Make an empty [commit](#first-commit) on this branch and push.
+4. Make an [empty commit](#first-commit) on this branch and push.
 ```
 git commit -m 'message' --allow-empty
 git push -u origin new-branch
