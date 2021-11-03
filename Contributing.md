@@ -2,7 +2,7 @@
 
 ## I want to contribute to the project. What should I do?
 
-1. Find one or more issues you want to resolve.
+1. Find one or more issues you want to resolve. Make sure there is nobody else working on such issues.
 2. Follow the [[Development]] guide to set up the project. Consider you will have to fork the project you want to contribute to.
 3. Create a new [branch](#how-should-i-name-my-branches) from develop in your forked project.
 ```
@@ -34,6 +34,8 @@ Commits should be as **descriptive** and **atomic** as possible.
 A first and mandatory commit has to be done, as mentioned before, to create the PR. This commit must follow this format:
 
 *Brief description*. Resolves #ISSUE1, resolves #ISSUE2...
+
+This allows other collaborators to know you are already working on these issues.
 
 ### Descriptive commit messages
 
