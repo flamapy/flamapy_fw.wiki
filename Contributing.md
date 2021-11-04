@@ -33,7 +33,7 @@ Commits should be as **descriptive** and **atomic** as possible.
 
 A first and mandatory commit has to be done, as mentioned before, to create the PR. This commit must follow this format:
 
-*Brief description*. Resolves #ISSUE1, resolves #ISSUE2...
+_**Brief description. Resolves #ISSUE1, resolves #ISSUE2...**_
 
 This allows other collaborators to know you are already working on these issues.
 
@@ -58,8 +58,37 @@ Commit messages should be as short and descriptive as possible, including less t
 
 ## I found an error while working in a project. What should I do?
 
-TODO
+### The error found is outside the scope of my work.
+
+1. Make sure it is an actual error and not a bad interaction between your code and the rest of the project.
+2. Open an issue to keep track of the error.
+3. You can assign the issue yourself if you either want to fix the error or need to do so for your code to work. In any case, please comment your PR to tell you are working on that issue.
+
+### The error found comes from my own code.
+
+* Fix it as soon as possible to prevent it from scaling.
+* If you have already committed the code, try rolling back or finding a solution that leaves your [PR as clean as possible](#clean-pull-requests).
 
 ## What do I have to do to get my request accepted?
 
-TODO
+### Mandatory conditions
+
+* Your code must work and provide a solution to its correspondent issues.
+* **pytest** command must return no errors.
+* Code quality commands **prospector** and **mypy famapy** must return no messages.
+* You must include functional testing to newly implemented features.
+
+### Recommendations and good practices
+
+#### Clean pull requests
+
+* Keep your commits [atomic](#atomic-commits) and [descriptive](#descriptive-commit-messages).
+* Avoid committing fixes for your own code. Rollback instead, for example, through *git rebase*.
+* You PR should end up looking like a history of concurrent descriptive commits that add up functionality until the issue is resolved.
+
+#### Clean code
+
+* Modularize your code with descriptive function names.
+* Comment your code, but do not overdo it.
+* Keep your lines short and readable.
+* Use descriptive variable names.
