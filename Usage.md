@@ -59,7 +59,7 @@ For execute the command line:
 hug -f famapy/endpoint/diverso-lab.py -c help
 # Example
 hug -f famapy/endpoint/diverso-lab.py -c get_plugins
-hug -f famapy/endpoint/diverso-lab.py -c get_operations_by_plugin
+hug -f famapy/endpoint/diverso-lab.py -c get_operations_name_by_plugin fm_metamodel
 hug -f famapy/endpoint/diverso-lab.py -c use_operation_from_fm_file famapy.metamodels.pysat_metamodel Valid test.xml
 ```
 
