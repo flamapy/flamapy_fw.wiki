@@ -60,7 +60,7 @@ hug -f famapy/endpoint/diverso-lab.py -c help
 # Example
 hug -f famapy/endpoint/diverso-lab.py -c get_plugins
 hug -f famapy/endpoint/diverso-lab.py -c get_operations_name_by_plugin fm_metamodel
-hug -f famapy/endpoint/diverso-lab.py -c use_operation_from_fm_file famapy.metamodels.pysat_metamodel Valid test.xml
+hug -f famapy/endpoint/diverso-lab.py -c use_operation_from_file Valid test.xml
 ```
 
 For execute the HTTP API:
