@@ -2,7 +2,7 @@
 
 ## I want to contribute to the project. What should I do?
 
-1. Find one or more issues you want to resolve. Make sure there is nobody else working on such issues.
+1. Find one or more issues you want to resolve. Make sure nobody else is working on such issues.
 2. Follow the [[Development]] guide to set up the project. Consider you will have to fork the project you want to contribute to.
 3. Create a new [branch](#how-should-i-name-my-branches) from develop in your forked project.
 ```
@@ -15,7 +15,7 @@ git push -u origin new-branch
 ```
 
 5. Create a PR with this empty commit, from your new branch, to base repository's develop branch.
-6. From this, any change you commit and push to your branch will be added to the PR. Keep [committing](#how-should-i-commit) until you finish developing your contribution and close your pull request so maintainers can revise it.
+6. From this, any change you commit and push to your branch will be added to the PR. Keep [committing](#how-should-i-commit) until you finish developing your contribution and close your pull request so maintainers can revise it. Check [this](#what-do-i-have-to-do-to-get-my-request-accepted) to know the requisites to get you request accepted.
 
 ## What can I contribute to?
 
@@ -89,6 +89,8 @@ You can open an issue any time you find a bug or an idea to implement in a proje
 * You must include functional testing to newly implemented features.
 
 ### Recommendations and good practices
+
+These practices are not mandatory, but consider that highly messy contributions can be rejected. They also make it easier for maintainers to revise your requests, allowing them to give you feedback instead of just rejecting your contribution.
 
 #### Clean pull requests
 
