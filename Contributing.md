@@ -61,13 +61,23 @@ Commit messages should be as short and descriptive as possible, including less t
 ### The error found is outside the scope of my work.
 
 1. Make sure it is an actual error and not a bad interaction between your code and the rest of the project.
-2. Open an issue to keep track of the error.
+2. [Open an issue](#how-and-when-can-i-open-a-new-issue) to keep track of the error.
 3. You can assign the issue yourself if you either want to fix the error or need to do so for your code to work. In any case, please comment your PR to tell you are working on that issue.
 
 ### The error found comes from my own code.
 
 * Fix it as soon as possible to prevent it from scaling.
 * If you have already committed the code, try rolling back or finding a solution that leaves your [PR as clean as possible](#clean-pull-requests).
+
+## How and when can I open a new issue?
+
+You can open an issue any time you find a bug or an idea to implement in a project. Whatever the reason is, issues will keep track of the remaining and finished tasks in projects. To keep the issues environment as efficient as possible, please consider the following practices:
+
+* Provide a descriptive short title. Use description to give more in-depth details.
+* Use labels to make your issues easier to filter.
+* For bugs, try to find and mention the author of the code which is failing.
+* For bugs, include as many details as possible to make them replicable and testable.
+* Keep your notifications on so you know about mentions or comments on your issues.
 
 ## What do I have to do to get my request accepted?
 
