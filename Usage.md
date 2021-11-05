@@ -27,7 +27,14 @@ The execution from the command line is relying on the hug python module. So we w
 pip install hug
 ```
 
-After hug is installed we can execute the command 
+After hug is installed we have to clone famapy core source code:
+
+```
+git clone https://github.com/diverso-lab/core
+cd core
+``` 
+
+Then we can run this command:
 
 ```
 hug -f famapy/endpoint/diverso-lab.py -c use_operation_from_file Valid <path to the serialization of the feature model e.g. test.xml>
