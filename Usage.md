@@ -31,13 +31,12 @@ After hug is installed we have to clone famapy core source code:
 
 ```
 git clone https://github.com/diverso-lab/core
-cd core
 ``` 
 
 Then we can run this command:
 
 ```
-hug -f famapy/endpoint/diverso-lab.py -c use_operation_from_file Valid <path to the serialization of the feature model e.g. test.xml>
+hug -f core/famapy/endpoint/diverso-lab.py -c use_operation_from_file Valid <path to the serialization of the feature model e.g. test.xml>
 ```
 ### From a user python script.
 To execute a simple operation in our script we should import the module and simply call the operation. For example
@@ -63,17 +62,17 @@ With the hug python library, we have created two different endpoints:
 For execute the command line:
 
 ```
-hug -f famapy/endpoint/diverso-lab.py -c help
+hug -f core/famapy/endpoint/diverso-lab.py -c help
 # Example
-hug -f famapy/endpoint/diverso-lab.py -c get_plugins
-hug -f famapy/endpoint/diverso-lab.py -c get_operations_name_by_plugin fm_metamodel
-hug -f famapy/endpoint/diverso-lab.py -c use_operation_from_file Valid test.xml
+hug -f core/famapy/endpoint/diverso-lab.py -c get_plugins
+hug -f core/famapy/endpoint/diverso-lab.py -c get_operations_name_by_plugin fm_metamodel
+hug -f core/famapy/endpoint/diverso-lab.py -c use_operation_from_file Valid test.xml
 ```
 
 For execute the HTTP API:
 
 ```
-hug -f famapy/endpoint/diverso-lab.py  # mount the endpoint in port 8000
+hug -f core/famapy/endpoint/diverso-lab.py  # mount the endpoint in port 8000
 # Doc: hug generate doc in json when you access to no exist endpoint
 http://localhost:8000/example/
 # Example
