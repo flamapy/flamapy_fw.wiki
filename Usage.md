@@ -77,7 +77,7 @@ hug -f famapy/endpoint/diverso-lab.py  # mount the endpoint in port 8000
 http://localhost:8000/example/
 # Example
 http://localhost:8000/v1/get-plugins/
-http://localhost:8000/v1/get-operations/famapy.metamodels.pysat_metamodel/
+http://localhost:8000/v1/get-operations/pysat_metamodel/
 ```
 
 Extra: If you want expose your api at the world, you can use ngrok (https://ngrok.com/):
