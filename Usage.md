@@ -78,6 +78,7 @@ http://localhost:8000/example/
 # Example
 http://localhost:8000/v1/get-plugins/
 http://localhost:8000/v1/get-operations/pysat_metamodel/
+http://localhost:8000/v1/use-operation-from-file/Valid/test.xml
 ```
 
 Extra: If you want expose your api at the world, you can use ngrok (https://ngrok.com/):
