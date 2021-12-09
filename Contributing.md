@@ -13,7 +13,7 @@ git push -u origin new-branch
 ```
 
 5. Create a PR with this empty commit, from your new branch, to base repository's develop branch.
-6. From this, any change you commit and push to your branch will be added to the PR. Keep [committing](#how-should-i-commit) until you finish developing your contribution and close your pull request so maintainers can revise it. Check [this](#what-do-i-have-to-do-to-get-my-request-accepted) to know the requisites to get you request accepted.
+6. From this, any change you commit and push to your branch will be added to the PR. Keep [committing](#how-should-i-commit) until you finish developing your contribution and mention a maintainer so they can revise it. Check [this](#what-do-i-have-to-do-to-get-my-request-accepted) to know the requisites to get you request accepted.
 
 # What can I contribute to?
 
