@@ -12,7 +12,7 @@ git commit -m 'message' --allow-empty
 git push -u origin new-branch
 ```
 
-5. Create a PR with this empty commit, from your new branch, to base repository's develop branch.
+5. Create a PR with this empty commit, from your new branch, to base repository's develop branch. This PR's name must end with a keyword such as "solves" or "fixes" followed by the issues it solves (e.g., solves #115 #120)
 6. From this, any change you commit and push to your branch will be added to the PR. Keep [committing](#how-should-i-commit) until you finish developing your contribution and mention a maintainer so they can revise it. Check [this](#what-do-i-have-to-do-to-get-my-request-accepted) to know the requisites to get you request accepted.
 
 # What can I contribute to?
