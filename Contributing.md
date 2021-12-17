@@ -29,9 +29,7 @@ Commits should be as **descriptive** and **atomic** as possible.
 
 ## First commit
 
-A first and mandatory commit has to be done, as mentioned before, to create the PR. This commit must follow this format:
-
-_**Brief description. Resolves #ISSUE1, resolves #ISSUE2...**_
+A first and mandatory commit has to be done, as mentioned before, to create the PR. This commit should contain a brief description of the remaining work.
 
 This allows other collaborators to know you are already working on these issues.
 
