@@ -4,9 +4,10 @@ Here, we will describe the workflow to be followed by project maintainers to kee
 
 ## Develop branch
 
-Any pull request which follows the contributing guidelines, solves an issue and is therefore accepted, MUST be squashed and merged into develop branch (unless it contains more than one atomic contribution). Merge commits MUST follow the [Conventional Commits](https://www.conventionalcommits.org/) (CC) specification, providing a changelog-oriented information.
+Any pull request containing a contribution which will be accepted MUST be managed using [this](#editing-develop-requests).
 
-[More info on how to manage develop requests](#editing-develop-requests)
+All squashed commits MUST follow [Conventional Commits](https://www.conventionalcommits.org/) (CC).
+
 ## Master branch and releases
 
 When starting a new release's development, a pull request from develop to master MUST be opened as soon as a first contribution is merged into develop. By doing this, every commit which is part of the upcoming release will be listed there.
